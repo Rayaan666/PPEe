@@ -7,7 +7,7 @@ import './CorporateGalas.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const canonicalUrl = 'https://perfectpartyeventsae.com/services/corporate-gala-events-abu-dhabi';
+const canonicalUrl = 'https://perfectpartyeventsae.com/services/corporate-gala-events-abu-dhabi/';
 const galaImage = '/services/2.png';
 
 const deliverables = [
@@ -240,7 +240,7 @@ const CorporateGalas = () => {
           <nav className="gala-breadcrumbs" aria-label="Breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/services">Services</Link>
+            <Link to="/services/">Services</Link>
             <span>/</span>
             <Link to="/corporate-events/">Corporate Events</Link>
             <span>/</span>
@@ -255,7 +255,7 @@ const CorporateGalas = () => {
             Premium gala dinner Abu Dhabi planning for awards nights, executive celebrations, annual corporate events, stage production, AV, and refined VIP hospitality across the UAE.
           </p>
           <div className="gala-hero-actions">
-            <Link to="/contact-us" className="gala-btn gala-btn-primary">Book a Consultation</Link>
+            <Link to="/contact-us/" className="gala-btn gala-btn-primary">Book a Consultation</Link>
           </div>
         </div>
       </section>
@@ -375,8 +375,8 @@ const CorporateGalas = () => {
             </div>
           </div>
           <div className="gala-cta-actions">
-            <Link to="/contact-us" className="gala-btn gala-btn-primary">Request a Free Proposal</Link>
-            <Link to="/contact-us" className="gala-btn gala-btn-secondary" style={{ border: '1px solid var(--color-warm-white)', color: 'var(--color-warm-white)', background: 'rgba(255, 255, 255, 0.12)' }}>Speak to an Event Director</Link>
+            <Link to="/contact-us/" className="gala-btn gala-btn-primary">Request a Free Proposal</Link>
+            <Link to="/contact-us/" className="gala-btn gala-btn-secondary" style={{ border: '1px solid var(--color-warm-white)', color: 'var(--color-warm-white)', background: 'rgba(255, 255, 255, 0.12)' }}>Speak to an Event Director</Link>
           </div>
         </div>
       </section>

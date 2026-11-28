@@ -103,7 +103,7 @@ const PrivacyPolicy = () => {
             <p>
               To exercise these rights, please contact us at{' '}
               <a href="mailto:info@perfectpartyeventsae.com">info@perfectpartyeventsae.com</a> or via our{' '}
-              <a href="/contact-us">contact page</a>.
+              <a href="/contact-us/">contact page</a>.
             </p>
           </div>
 

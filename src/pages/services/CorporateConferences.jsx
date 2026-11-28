@@ -7,7 +7,7 @@ import './CorporateConferences.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const canonicalUrl = 'https://perfectpartyeventsae.com/services/corporate-conference-organizer-abu-dhabi';
+const canonicalUrl = 'https://perfectpartyeventsae.com/services/corporate-conference-organizer-abu-dhabi/';
 const conferenceImage = '/services/4.png';
 const detailImage = '/services/3.png';
 
@@ -279,7 +279,7 @@ const CorporateConferences = () => {
           <nav className="conf-breadcrumbs" aria-label="Breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/services">Services</Link>
+            <Link to="/services/">Services</Link>
             <span>/</span>
             <Link to="/corporate-events/">Corporate Events</Link>
             <span>/</span>
@@ -294,7 +294,7 @@ const CorporateConferences = () => {
             Professional conference and summit management for executive meetings, business forums, congresses, panel discussions, live streaming, registration, and precise event logistics across the UAE.
           </p>
           <div className="conf-hero-actions">
-            <Link to="/contact-us" className="conf-btn conf-btn-primary">Plan Your Conference</Link>
+            <Link to="/contact-us/" className="conf-btn conf-btn-primary">Plan Your Conference</Link>
           </div>
         </div>
       </section>
@@ -488,8 +488,8 @@ const CorporateConferences = () => {
             </div>
           </div>
           <div className="conf-cta-actions">
-            <Link to="/contact-us" className="conf-btn conf-btn-primary">Request a Free Proposal</Link>
-            <Link to="/contact-us" className="conf-btn conf-btn-secondary" style={{ border: '1px solid var(--color-warm-white)', color: 'var(--color-warm-white)', background: 'rgba(255, 255, 255, 0.12)' }}>Speak to a Conference Specialist</Link>
+            <Link to="/contact-us/" className="conf-btn conf-btn-primary">Request a Free Proposal</Link>
+            <Link to="/contact-us/" className="conf-btn conf-btn-secondary" style={{ border: '1px solid var(--color-warm-white)', color: 'var(--color-warm-white)', background: 'rgba(255, 255, 255, 0.12)' }}>Speak to a Conference Specialist</Link>
           </div>
         </div>
       </section>

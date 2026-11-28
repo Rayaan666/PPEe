@@ -331,11 +331,11 @@ const About = () => {
               Whether you are planning a prestigious corporate gala in Abu Dhabi, a bespoke private celebration, or a luxury brand activation in the UAE, our experienced event organizers manage and style every detail to perfection.
             </p>
             <div className="cta-actions">
-              <Link to="/contact-us" className="cta-btn-primary">
+              <Link to="/contact-us/" className="cta-btn-primary">
                 <span>Schedule a VIP Consultation</span>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </Link>
-              <Link to="/gallery" className="cta-btn-primary">
+              <Link to="/gallery/" className="cta-btn-primary">
                 <span>Explore Our Event Gallery</span>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </Link>

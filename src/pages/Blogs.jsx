@@ -10,7 +10,7 @@ const Blogs = () => {
           name="description"
           content="Insights, tips, and trends on luxury event planning, corporate event management, and private celebrations in Abu Dhabi and Dubai."
         />
-        <link rel="canonical" href="https://perfectpartyeventsae.com/blogs" />
+        <link rel="canonical" href="https://perfectpartyeventsae.com/blog/" />
       </Helmet>
       <h1 className="gradient-text">Journal & Insights</h1>
       <p style={{marginTop: '2rem'}}>Blog articles coming soon...</p>

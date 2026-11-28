@@ -80,7 +80,7 @@ const Gallery = () => {
           name="description"
           content="Browse our luxury portfolio showcase of corporate galas, custom exhibition stands, high-impact product launches, and business conferences across Abu Dhabi and Dubai."
         />
-        <link rel="canonical" href="https://perfectpartyeventsae.com/gallery" />
+        <link rel="canonical" href="https://perfectpartyeventsae.com/gallery/" />
       </Helmet>
 
       {/* Hero Section */}

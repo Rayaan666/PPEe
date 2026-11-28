@@ -7,7 +7,7 @@ import './ProductLaunches.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const canonicalUrl = 'https://perfectpartyeventsae.com/services/product-launch-events-abu-dhabi';
+const canonicalUrl = 'https://perfectpartyeventsae.com/services/product-launch-events-abu-dhabi/';
 const launchImage = '/services/3.png';
 const detailImage = '/services/5.png';
 
@@ -302,7 +302,7 @@ const ProductLaunches = () => {
           <nav className="pl-breadcrumbs" aria-label="Breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/services">Services</Link>
+            <Link to="/services/">Services</Link>
             <span>/</span>
             <Link to="/corporate-events/">Corporate Events</Link>
             <span>/</span>
@@ -317,7 +317,7 @@ const ProductLaunches = () => {
             Premium launch planning for brands that need a reveal moment with cinematic staging, technical precision, press-ready styling, and guest engagement across Abu Dhabi and the UAE.
           </p>
           <div className="pl-hero-actions">
-            <Link to="/contact-us" className="pl-btn pl-btn-primary">Plan Your Launch</Link>
+            <Link to="/contact-us/" className="pl-btn pl-btn-primary">Plan Your Launch</Link>
           </div>
         </div>
       </section>
@@ -435,8 +435,8 @@ const ProductLaunches = () => {
             </div>
           </div>
           <div className="pl-cta-actions">
-            <Link to="/contact-us" className="pl-btn pl-btn-primary">Request a Launch Proposal</Link>
-            <Link to="/contact-us" className="pl-btn pl-btn-secondary" style={{ border: '1px solid var(--color-warm-white)', color: 'var(--color-warm-white)', background: 'rgba(255, 255, 255, 0.12)' }}>Speak to a Launch Specialist</Link>
+            <Link to="/contact-us/" className="pl-btn pl-btn-primary">Request a Launch Proposal</Link>
+            <Link to="/contact-us/" className="pl-btn pl-btn-secondary" style={{ border: '1px solid var(--color-warm-white)', color: 'var(--color-warm-white)', background: 'rgba(255, 255, 255, 0.12)' }}>Speak to a Launch Specialist</Link>
           </div>
         </div>
       </section>

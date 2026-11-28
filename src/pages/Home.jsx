@@ -135,7 +135,7 @@ const Home = () => {
             </h1>
             <div className="hero-meta fade-up" style={{ animationDelay: '1.5s' }}>
               <p>We plan, style, and coordinate premier corporate events, luxury private celebrations, theme decorations, and brand activations across Abu Dhabi &amp; Dubai, UAE.</p>
-              <Link to="/services" className="btn-editorial">Explore Services</Link>
+              <Link to="/services/" className="btn-editorial">Explore Services</Link>
             </div>
           </div>
           <div className="hero-visual">
@@ -232,7 +232,7 @@ const Home = () => {
               <div className="service-info">
                 <h3 itemProp="name">Exhibition Stand Design &amp; Build</h3>
                 <p itemProp="description">Designing and fabricating bespoke exhibition stands and interactive booths in Abu Dhabi and Dubai. We manage everything from custom design and council approvals to workshop fabrication and complete AV/lighting integration.</p>
-                <Link to="/services/exhibition-stand-design-abu-dhabi" className="btn-editorial" aria-label="Learn more about Exhibition Stand Design and Build in Dubai and Abu Dhabi">Learn More</Link>
+                <Link to="/services/exhibition-stand-design-abu-dhabi/" className="btn-editorial" aria-label="Learn more about Exhibition Stand Design and Build in Dubai and Abu Dhabi">Learn More</Link>
               </div>
               <div className="service-visual">
                 <div className="service-img">
@@ -253,7 +253,7 @@ const Home = () => {
               <div className="service-info">
                 <h3 itemProp="name">Corporate Galas &amp; Awards Production</h3>
                 <p itemProp="description">Elevating high-end corporate retreats, annual galas, and prestigious award ceremonies across the UAE. We deliver complete audio-visual setup, stage design, VIP guest hospitality, and premium coordination.</p>
-                <Link to="/services/corporate-gala-events-abu-dhabi" className="btn-editorial" aria-label="Learn more about corporate gala and awards production in the UAE">Learn More</Link>
+                <Link to="/services/corporate-gala-events-abu-dhabi/" className="btn-editorial" aria-label="Learn more about corporate gala and awards production in the UAE">Learn More</Link>
               </div>
             </article>
 
@@ -264,7 +264,7 @@ const Home = () => {
               <div className="service-info">
                 <h3 itemProp="name">Bespoke Product Launch Events</h3>
                 <p itemProp="description">Unveil your brand to the UAE market with precision. We specialize in experiential product launches, premium media styling, high-end technical staging, and interactive custom brand environments.</p>
-                <Link to="/services/product-launch-events-abu-dhabi" className="btn-editorial" aria-label="Learn more about bespoke product launch events in the UAE">Learn More</Link>
+                <Link to="/services/product-launch-events-abu-dhabi/" className="btn-editorial" aria-label="Learn more about bespoke product launch events in the UAE">Learn More</Link>
               </div>
               <div className="service-visual">
                 <div className="service-img">
@@ -285,7 +285,7 @@ const Home = () => {
               <div className="service-info">
                 <h3 itemProp="name">Corporate Conferences &amp; Summits</h3>
                 <p itemProp="description">End-to-end congress and summit coordination in Dubai for global enterprises. Managing AV logistics, live broadcast streaming, interpreter setups, and premium registration portals.</p>
-                <Link to="/services/corporate-conference-organizer-abu-dhabi" className="btn-editorial" aria-label="Learn more about corporate conference and summit management in the UAE">Learn More</Link>
+                <Link to="/services/corporate-conference-organizer-abu-dhabi/" className="btn-editorial" aria-label="Learn more about corporate conference and summit management in the UAE">Learn More</Link>
               </div>
             </article>
 
@@ -296,7 +296,7 @@ const Home = () => {
               <div className="service-info">
                 <h3 itemProp="name">Experiential Brand Activations</h3>
                 <p itemProp="description">Forging powerful, emotional connections between consumers and your product. Interactive pop-up shops, luxury shopping mall setups, and creative digital installations across the Emirates.</p>
-                <Link to="/services/brand-activation-agency-abu-dhabi" className="btn-editorial" aria-label="Learn more about experiential brand activations in Dubai and Abu Dhabi">Learn More</Link>
+                <Link to="/services/brand-activation-agency-abu-dhabi/" className="btn-editorial" aria-label="Learn more about experiential brand activations in Dubai and Abu Dhabi">Learn More</Link>
               </div>
               <div className="service-visual">
                 <div className="service-img">
@@ -450,11 +450,11 @@ const Home = () => {
               From intimate private affairs to grand-scale corporate galas across Dubai & Abu Dhabi — we engineer unforgettable events for clients who demand only the finest.
             </p>
             <div className="cta-actions">
-              <Link to="/contact-us" className="cta-btn-primary">
+              <Link to="/contact-us/" className="cta-btn-primary">
                 <span>Book a Private Consultation</span>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </Link>
-              <Link to="/gallery" className="cta-btn-primary">
+              <Link to="/gallery/" className="cta-btn-primary">
                 <span>View Our Work</span>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </Link>

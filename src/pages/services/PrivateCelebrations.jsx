@@ -59,11 +59,15 @@ const PrivateCelebrations = () => {
     return () => ctx.revert();
   }, []);
 
+  const canonicalUrl = 'https://perfectpartyeventsae.com/services/theme-decoration-private-events-abu-dhabi/';
+
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Service",
+        "@id": `${canonicalUrl}#service`,
+        "url": canonicalUrl,
         "name": "Private Event Planning and Theme Decoration Abu Dhabi",
         "provider": { "@id": "https://perfectpartyeventsae.com/#organization" },
         "description": "Bespoke private event planning and theme decoration in Abu Dhabi for birthdays, engagements, dinners, family celebrations, and special occasions.",
@@ -77,6 +81,8 @@ const PrivateCelebrations = () => {
       <Helmet>
         <title>Private Event Planner Abu Dhabi | Perfect Party Events</title>
         <meta name="description" content="Bespoke private event planning and theme decoration in Abu Dhabi for birthdays, engagements, dinners, family celebrations, and special occasions." />
+        <link rel="canonical" href={canonicalUrl} />
+        <meta property="og:url" content={canonicalUrl} />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       </Helmet>
 
@@ -93,7 +99,7 @@ const PrivateCelebrations = () => {
         
         <div className="cel-hero-content">
           <div className="cel-breadcrumbs">
-            <Link to="/">Home</Link> <span>/</span> <Link to="/services">Services</Link> <span>/</span> <span>Private Celebrations</span>
+            <Link to="/">Home</Link> <span>/</span> <Link to="/services/">Services</Link> <span>/</span> <span>Private Celebrations</span>
           </div>
           <h1 className="cel-hero-title">Private Events & Theme Decoration</h1>
           <p className="cel-hero-desc">Intimate celebrations crafted with the same rigorous production standards as our largest galas, scaled perfectly for your closest circle in Abu Dhabi.</p>
@@ -194,7 +200,7 @@ const PrivateCelebrations = () => {
       <section id="consultation" className="cel-cta">
         <h2>Planning a Celebration?</h2>
         <p>Speak with our team about the concept, design, production, and coordination of your upcoming private event in Abu Dhabi.</p>
-        <Link to="/contact-us" className="cel-btn">Plan Your Celebration</Link>
+        <Link to="/contact-us/" className="cel-btn">Plan Your Celebration</Link>
       </section>
 
     </div>

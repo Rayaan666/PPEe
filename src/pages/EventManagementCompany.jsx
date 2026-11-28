@@ -76,27 +76,27 @@ const EventManagementCompany = () => {
             </div>
             
             <div className="ce-card">
-              <h3><Link to="/services/exhibition-stand-design-abu-dhabi">Exhibition Stand Design</Link></h3>
+              <h3><Link to="/services/exhibition-stand-design-abu-dhabi/">Exhibition Stand Design</Link></h3>
               <p>Bespoke exhibition booths and trade show pavilions managed from 3D concept to full fabrication.</p>
-              <Link to="/services/exhibition-stand-design-abu-dhabi" className="ce-link">Explore Exhibition Stands &rarr;</Link>
+              <Link to="/services/exhibition-stand-design-abu-dhabi/" className="ce-link">Explore Exhibition Stands &rarr;</Link>
             </div>
 
             <div className="ce-card">
-              <h3><Link to="/services/product-launch-events-abu-dhabi">Product Launches</Link></h3>
+              <h3><Link to="/services/product-launch-events-abu-dhabi/">Product Launches</Link></h3>
               <p>Immersive reveals designed to captivate audiences and maximize your brand's market impact.</p>
-              <Link to="/services/product-launch-events-abu-dhabi" className="ce-link">Explore Product Launches &rarr;</Link>
+              <Link to="/services/product-launch-events-abu-dhabi/" className="ce-link">Explore Product Launches &rarr;</Link>
             </div>
 
             <div className="ce-card">
-              <h3><Link to="/services/corporate-conference-organizer-abu-dhabi">Corporate Conferences</Link></h3>
+              <h3><Link to="/services/corporate-conference-organizer-abu-dhabi/">Corporate Conferences</Link></h3>
               <p>Professional summit and conference event management with meticulous logistical precision.</p>
-              <Link to="/services/corporate-conference-organizer-abu-dhabi" className="ce-link">Explore Conferences &rarr;</Link>
+              <Link to="/services/corporate-conference-organizer-abu-dhabi/" className="ce-link">Explore Conferences &rarr;</Link>
             </div>
 
             <div className="ce-card">
-              <h3><Link to="/services/brand-activation-agency-abu-dhabi">Brand Activations</Link></h3>
+              <h3><Link to="/services/brand-activation-agency-abu-dhabi/">Brand Activations</Link></h3>
               <p>Interactive pop-up experiences that forge deep emotional connections with your consumers.</p>
-              <Link to="/services/brand-activation-agency-abu-dhabi" className="ce-link">Explore Brand Activations &rarr;</Link>
+              <Link to="/services/brand-activation-agency-abu-dhabi/" className="ce-link">Explore Brand Activations &rarr;</Link>
             </div>
           </div>
         </div>
@@ -114,8 +114,8 @@ const EventManagementCompany = () => {
               Our full-service event management approach ensures that every detail—from stage fabrication and AV integration to VIP hospitality and venue sourcing—is handled with precision, making us the trusted choice for corporate event management in Abu Dhabi.
             </p>
             <div className="ce-cta-wrap">
-              <Link to="/services" className="btn-editorial" style={{marginRight: '1rem'}}>View All Services</Link>
-              <Link to="/contact-us" className="btn-editorial">Contact Our Team</Link>
+              <Link to="/services/" className="btn-editorial" style={{marginRight: '1rem'}}>View All Services</Link>
+              <Link to="/contact-us/" className="btn-editorial">Contact Our Team</Link>
             </div>
           </article>
         </div>

@@ -11,7 +11,7 @@ const Footer = () => {
           <div className="footer-col-left">
             <span className="footer-label">Ready for perfection?</span>
             <h2 className="footer-cta-text">Let's craft your <br/> <span className="subheading">legacy.</span></h2>
-            <Link to="/contact-us" className="btn-editorial" style={{marginTop: '2rem', display: 'inline-block'}}>
+            <Link to="/contact-us/" className="btn-editorial" style={{marginTop: '2rem', display: 'inline-block'}}>
               Start the conversation
             </Link>
           </div>
@@ -22,12 +22,12 @@ const Footer = () => {
                 <span className="footer-label">Menu</span>
                 <ul>
                   <li><Link to="/">Home</Link></li>
-                  <li><Link to="/about-us">About Us</Link></li>
-                  <li><Link to="/services">Services</Link></li>
-                  <li><Link to="/rentals">Rentals</Link></li>
-                  <li><Link to="/gallery">Portfolio</Link></li>
+                  <li><Link to="/about-us/">About Us</Link></li>
+                  <li><Link to="/services/">Services</Link></li>
+                  <li><Link to="/rentals/">Rentals</Link></li>
+                  <li><Link to="/gallery/">Portfolio</Link></li>
                   <li><Link to="/blog/">Blog</Link></li>
-                  <li><Link to="/contact-us">Contact</Link></li>
+                  <li><Link to="/contact-us/">Contact</Link></li>
                 </ul>
               </div>
               <div className="footer-nav-col">
@@ -57,8 +57,8 @@ const Footer = () => {
         <div className="footer-bottom">
           <p className="copyright">&copy; {new Date().getFullYear()} Perfect Party Events. All Rights Reserved.</p>
           <div className="legal">
-            <Link to="/privacy-policy" onClick={(e) => e.preventDefault()}>Privacy Policy</Link>
-            <Link to="/terms-conditions" onClick={(e) => e.preventDefault()}>Terms & Conditions</Link>
+            <Link to="/privacy-policy/" onClick={(e) => e.preventDefault()}>Privacy Policy</Link>
+            <Link to="/terms-conditions/" onClick={(e) => e.preventDefault()}>Terms & Conditions</Link>
           </div>
         </div>
 

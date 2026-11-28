@@ -98,7 +98,7 @@ const CorporateEvents = () => {
           <nav className="ce-breadcrumbs" aria-label="Breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/services">Services</Link>
+            <Link to="/services/">Services</Link>
             <span>/</span>
             <span>Corporate Events</span>
           </nav>
@@ -120,33 +120,33 @@ const CorporateEvents = () => {
 
           <div className="ce-grid">
             <div className="ce-card">
-              <h3><Link to="/services/corporate-gala-events-abu-dhabi">Corporate Galas &amp; Award Ceremonies</Link></h3>
+              <h3><Link to="/services/corporate-gala-events-abu-dhabi/">Corporate Galas &amp; Award Ceremonies</Link></h3>
               <p>Elevate your annual galas with stunning stage design, AV production, and VIP hospitality.</p>
-              <Link to="/services/corporate-gala-events-abu-dhabi" className="ce-link">Explore Corporate Galas &rarr;</Link>
+              <Link to="/services/corporate-gala-events-abu-dhabi/" className="ce-link">Explore Corporate Galas &rarr;</Link>
             </div>
             
             <div className="ce-card">
-              <h3><Link to="/services/product-launch-events-abu-dhabi">Experiential Product Launches</Link></h3>
+              <h3><Link to="/services/product-launch-events-abu-dhabi/">Experiential Product Launches</Link></h3>
               <p>Unveil your brand with precision through high-end technical staging and immersive environments.</p>
-              <Link to="/services/product-launch-events-abu-dhabi" className="ce-link">Explore Product Launches &rarr;</Link>
+              <Link to="/services/product-launch-events-abu-dhabi/" className="ce-link">Explore Product Launches &rarr;</Link>
             </div>
 
             <div className="ce-card">
-              <h3><Link to="/services/corporate-conference-organizer-abu-dhabi">Corporate Conferences &amp; Summits</Link></h3>
+              <h3><Link to="/services/corporate-conference-organizer-abu-dhabi/">Corporate Conferences &amp; Summits</Link></h3>
               <p>End-to-end management for global summits, including logistics, registration, and live broadcasting.</p>
-              <Link to="/services/corporate-conference-organizer-abu-dhabi" className="ce-link">Explore Conferences &rarr;</Link>
+              <Link to="/services/corporate-conference-organizer-abu-dhabi/" className="ce-link">Explore Conferences &rarr;</Link>
             </div>
 
             <div className="ce-card">
-              <h3><Link to="/services/brand-activation-agency-abu-dhabi">Brand Activations &amp; Pop-ups</Link></h3>
+              <h3><Link to="/services/brand-activation-agency-abu-dhabi/">Brand Activations &amp; Pop-ups</Link></h3>
               <p>Interactive brand experiences and luxury retail setups designed to forge deep consumer connections.</p>
-              <Link to="/services/brand-activation-agency-abu-dhabi" className="ce-link">Explore Brand Activations &rarr;</Link>
+              <Link to="/services/brand-activation-agency-abu-dhabi/" className="ce-link">Explore Brand Activations &rarr;</Link>
             </div>
 
             <div className="ce-card">
-              <h3><Link to="/services/exhibition-stand-design-abu-dhabi">Exhibition Stand Design &amp; Build</Link></h3>
+              <h3><Link to="/services/exhibition-stand-design-abu-dhabi/">Exhibition Stand Design &amp; Build</Link></h3>
               <p>Bespoke exhibition booths and trade show pavilions managed from 3D concept to full fabrication.</p>
-              <Link to="/services/exhibition-stand-design-abu-dhabi" className="ce-link">Explore Exhibition Stands &rarr;</Link>
+              <Link to="/services/exhibition-stand-design-abu-dhabi/" className="ce-link">Explore Exhibition Stands &rarr;</Link>
             </div>
           </div>
         </div>
@@ -167,7 +167,7 @@ const CorporateEvents = () => {
               venue selection, and on-ground coordination to ensure your corporate events are seamless and memorable.
             </p>
             <div className="ce-cta-wrap">
-              <Link to="/contact-us" className="btn-editorial">Consult Our Event Planners</Link>
+              <Link to="/contact-us/" className="btn-editorial">Consult Our Event Planners</Link>
             </div>
           </article>
         </div>

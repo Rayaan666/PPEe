@@ -330,12 +330,12 @@ const Contact = () => {
         <div className="quick-links-container">
           <span className="quick-links-label">Explore Our Services</span>
           <div className="quick-links-grid">
-            <Link to="/services/exhibition-stand-design-abu-dhabi">Exhibition Stands</Link>
-            <Link to="/services/corporate-gala-events-abu-dhabi">Corporate Galas</Link>
-            <Link to="/services/product-launch-events-abu-dhabi">Product Launches</Link>
-            <Link to="/services/corporate-conference-organizer-abu-dhabi">Corporate Conferences</Link>
-            <Link to="/services/brand-activation-agency-abu-dhabi">Brand Activations</Link>
-            <Link to="/services/private-celebrations-abu-dhabi">Private Celebrations</Link>
+            <Link to="/services/exhibition-stand-design-abu-dhabi/">Exhibition Stands</Link>
+            <Link to="/services/corporate-gala-events-abu-dhabi/">Corporate Galas</Link>
+            <Link to="/services/product-launch-events-abu-dhabi/">Product Launches</Link>
+            <Link to="/services/corporate-conference-organizer-abu-dhabi/">Corporate Conferences</Link>
+            <Link to="/services/brand-activation-agency-abu-dhabi/">Brand Activations</Link>
+            <Link to="/services/theme-decoration-private-events-abu-dhabi/">Private Celebrations</Link>
           </div>
         </div>
       </section>

@@ -76,27 +76,27 @@ const EventOrganizers = () => {
             </div>
             
             <div className="ce-card">
-              <h3><Link to="/services/corporate-gala-events-abu-dhabi">Gala Dinner Organizers</Link></h3>
+              <h3><Link to="/services/corporate-gala-events-abu-dhabi/">Gala Dinner Organizers</Link></h3>
               <p>End-to-end event organization for prestigious awards nights and executive gala dinners.</p>
-              <Link to="/services/corporate-gala-events-abu-dhabi" className="ce-link">Explore Corporate Galas &rarr;</Link>
+              <Link to="/services/corporate-gala-events-abu-dhabi/" className="ce-link">Explore Corporate Galas &rarr;</Link>
             </div>
 
             <div className="ce-card">
-              <h3><Link to="/services/product-launch-events-abu-dhabi">Product Launch Planners</Link></h3>
+              <h3><Link to="/services/product-launch-events-abu-dhabi/">Product Launch Planners</Link></h3>
               <p>Creative event organizers focused on high-impact experiential product reveals.</p>
-              <Link to="/services/product-launch-events-abu-dhabi" className="ce-link">Explore Product Launches &rarr;</Link>
+              <Link to="/services/product-launch-events-abu-dhabi/" className="ce-link">Explore Product Launches &rarr;</Link>
             </div>
 
             <div className="ce-card">
-              <h3><Link to="/services/corporate-conference-organizer-abu-dhabi">Conference Organizers</Link></h3>
+              <h3><Link to="/services/corporate-conference-organizer-abu-dhabi/">Conference Organizers</Link></h3>
               <p>Meticulous event planning company handling logistics, registration, and AV for major summits.</p>
-              <Link to="/services/corporate-conference-organizer-abu-dhabi" className="ce-link">Explore Conferences &rarr;</Link>
+              <Link to="/services/corporate-conference-organizer-abu-dhabi/" className="ce-link">Explore Conferences &rarr;</Link>
             </div>
 
             <div className="ce-card">
-              <h3><Link to="/services/theme-decoration-private-events-abu-dhabi">Private Celebration Planners</Link></h3>
+              <h3><Link to="/services/theme-decoration-private-events-abu-dhabi/">Private Celebration Planners</Link></h3>
               <p>Discreet and luxurious event organizers for bespoke private parties and VIP gatherings.</p>
-              <Link to="/services/theme-decoration-private-events-abu-dhabi" className="ce-link">Explore Private Events &rarr;</Link>
+              <Link to="/services/theme-decoration-private-events-abu-dhabi/" className="ce-link">Explore Private Events &rarr;</Link>
             </div>
           </div>
         </div>
@@ -114,8 +114,8 @@ const EventOrganizers = () => {
               Our role as your event organizers in Abu Dhabi covers every detail—from strategic venue sourcing and bespoke event styling to comprehensive technical production and guest hospitality. Let us organize an unforgettable experience for your brand.
             </p>
             <div className="ce-cta-wrap">
-              <Link to="/services" className="btn-editorial" style={{marginRight: '1rem'}}>View All Services</Link>
-              <Link to="/contact-us" className="btn-editorial">Contact Our Planners</Link>
+              <Link to="/services/" className="btn-editorial" style={{marginRight: '1rem'}}>View All Services</Link>
+              <Link to="/contact-us/" className="btn-editorial">Contact Our Planners</Link>
             </div>
           </article>
         </div>

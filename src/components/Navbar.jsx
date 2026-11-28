@@ -40,12 +40,12 @@ const Navbar = () => {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'About', path: '/about-us' },
-    { name: 'Services', path: '/services' },
-    { name: 'Rentals', path: '/rentals' },
-    { name: 'Gallery', path: '/gallery' },
+    { name: 'About', path: '/about-us/' },
+    { name: 'Services', path: '/services/' },
+    { name: 'Rentals', path: '/rentals/' },
+    { name: 'Gallery', path: '/gallery/' },
     { name: 'Blog', path: '/blog/' },
-    { name: 'Contact', path: '/contact' },
+    { name: 'Contact', path: '/contact-us/' },
   ];
 
   return (

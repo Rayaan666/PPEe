@@ -67,16 +67,23 @@ export function AppContent() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about-us" element={<About />} />
+          <Route path="/about-us/" element={<About />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/services/" element={<Services />} />
           <Route path="/corporate-events" element={<CorporateEvents />} />
           <Route path="/corporate-events/" element={<CorporateEvents />} />
           
           {/* Dedicated Service Routes */}
           <Route path="/services/exhibition-stand-design-abu-dhabi" element={<ExhibitionStands />} />
+          <Route path="/services/exhibition-stand-design-abu-dhabi/" element={<ExhibitionStands />} />
           <Route path="/services/corporate-gala-events-abu-dhabi" element={<CorporateGalas />} />
+          <Route path="/services/corporate-gala-events-abu-dhabi/" element={<CorporateGalas />} />
           <Route path="/services/product-launch-events-abu-dhabi" element={<ProductLaunches />} />
+          <Route path="/services/product-launch-events-abu-dhabi/" element={<ProductLaunches />} />
           <Route path="/services/corporate-conference-organizer-abu-dhabi" element={<CorporateConferences />} />
+          <Route path="/services/corporate-conference-organizer-abu-dhabi/" element={<CorporateConferences />} />
           <Route path="/services/brand-activation-agency-abu-dhabi" element={<BrandActivations />} />
+          <Route path="/services/brand-activation-agency-abu-dhabi/" element={<BrandActivations />} />
           <Route path="/services/theme-decoration-private-events-abu-dhabi" element={<PrivateCelebrations />} />
           <Route path="/services/theme-decoration-private-events-abu-dhabi/" element={<PrivateCelebrations />} />
           <Route path="/services/private-celebrations-abu-dhabi" element={<PrivateCelebrations />} />

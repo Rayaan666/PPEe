@@ -6,42 +6,70 @@ import { execSync } from 'child_process';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const DIST_DIR = path.resolve(__dirname, 'dist');
+const PUBLIC_DIR = path.resolve(__dirname, 'public');
 const SERVER_ENTRY = path.resolve(DIST_DIR, 'server', 'entry-server.js');
 
+export const sitemapEntries = [
+  { loc: 'https://perfectpartyeventsae.com/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/about-us/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/services/', lastmod: '2026-08-22' },
+  { loc: 'https://perfectpartyeventsae.com/corporate-events/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/services/exhibition-stand-design-abu-dhabi/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/services/corporate-gala-events-abu-dhabi/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/services/product-launch-events-abu-dhabi/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/services/corporate-conference-organizer-abu-dhabi/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/services/brand-activation-agency-abu-dhabi/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/services/theme-decoration-private-events-abu-dhabi/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/gallery/', lastmod: '2026-08-22' },
+  { loc: 'https://perfectpartyeventsae.com/rentals/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/contact-us/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/event-management-company/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/event-organizers/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/how-to-design-the-best-creative-event-concept/', lastmod: '2026-08-22' },
+  { loc: 'https://perfectpartyeventsae.com/the-complete-corporate-event-planning-checklist-for-the-uae-2026/', lastmod: '2026-08-22' },
+  { loc: 'https://perfectpartyeventsae.com/how-to-choose-the-right-event-management-companies/', lastmod: '2026-08-22' },
+  { loc: 'https://perfectpartyeventsae.com/blog/', lastmod: '2026-11-08' },
+  { loc: 'https://perfectpartyeventsae.com/blog/exhibition-stand-design-companies-dubai/', lastmod: '2026-09-27' },
+  { loc: 'https://perfectpartyeventsae.com/blog/corporate-event-food-station-packages/', lastmod: '2026-10-03' },
+  { loc: 'https://perfectpartyeventsae.com/blog/outdoor-event-rentals-abu-dhabi-open-air-venues/', lastmod: '2026-10-04' },
+  { loc: 'https://perfectpartyeventsae.com/blog/luxury-event-av-lighting-packages-polished-launches/', lastmod: '2026-11-08' },
+  { loc: 'https://perfectpartyeventsae.com/blog/luxury-event-timeline-templates-abu-dhabi/', lastmod: '2026-11-08' },
+  { loc: 'https://perfectpartyeventsae.com/blog/uae-national-day-event-planning-abu-dhabi-dubai/', lastmod: '2026-11-08' }
+];
+
+// Routes to pre-render (25 canonical sitemap routes + 2 legal utility pages)
 const routes = [
-  '/',
-  '/about-us/',
-  '/contact-us/',
-  '/contact/',
-  '/gallery/',
-  '/blogs/',
+  ...sitemapEntries.map(e => new URL(e.loc).pathname),
   '/privacy-policy/',
-  '/terms-conditions/',
-  '/services/',
-  '/corporate-events/',
-  '/rentals/',
-  '/event-management-company/',
-  '/event-organizers/',
-  '/services/exhibition-stand-design-abu-dhabi/',
-  '/services/corporate-gala-events-abu-dhabi/',
-  '/services/product-launch-events-abu-dhabi/',
-  '/services/corporate-conference-organizer-abu-dhabi/',
-  '/services/brand-activation-agency-abu-dhabi/',
-  '/services/theme-decoration-private-events-abu-dhabi/',
-  '/services/private-celebrations-abu-dhabi/',
-  '/how-to-design-the-best-creative-event-concept/',
-  '/the-complete-corporate-event-planning-checklist-for-the-uae-2026/',
-  '/how-to-choose-the-right-event-management-companies/',
-  '/blog/',
-  '/blog/exhibition-stand-design-companies-dubai/',
-  '/blog/corporate-event-food-station-packages/',
-  '/blog/outdoor-event-rentals-abu-dhabi-open-air-venues/',
-  '/blog/luxury-event-av-lighting-packages-polished-launches/',
-  '/blog/luxury-event-timeline-templates-abu-dhabi/',
-  '/blog/uae-national-day-event-planning-abu-dhabi-dubai/'
+  '/terms-conditions/'
 ];
 
 const skipClientBuild = process.argv.includes('--skip-client-build');
+
+function generateSitemapXml() {
+  const urlsXml = sitemapEntries
+    .map(entry => {
+      return `  <url>\n    <loc>${entry.loc}</loc>\n    <lastmod>${entry.lastmod}</lastmod>\n  </url>`;
+    })
+    .join('\n');
+
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urlsXml}\n</urlset>\n`;
+}
+
+async function syncSitemapFiles() {
+  console.log('Generating and synchronizing sitemap.xml...');
+  const xmlContent = generateSitemapXml();
+
+  // Write to public/sitemap.xml (source)
+  const publicSitemapPath = path.join(PUBLIC_DIR, 'sitemap.xml');
+  await fs.writeFile(publicSitemapPath, xmlContent, 'utf-8');
+  console.log(`Synchronized sitemap to ${publicSitemapPath}`);
+
+  // Write to dist/sitemap.xml (build output)
+  const distSitemapPath = path.join(DIST_DIR, 'sitemap.xml');
+  await fs.writeFile(distSitemapPath, xmlContent, 'utf-8');
+  console.log(`Synchronized sitemap to ${distSitemapPath}`);
+}
 
 async function prerender() {
   if (!skipClientBuild) {
@@ -73,38 +101,52 @@ async function prerender() {
     const { html } = render(route, helmetContext);
     const { helmet } = helmetContext;
 
-    // Build the injected head tags
+    // Collect head tags from helmet if available
     let headTags = '';
     if (helmet) {
-      headTags += helmet.title.toString() + '\n';
-      headTags += helmet.meta.toString() + '\n';
-      headTags += helmet.link.toString() + '\n';
-      headTags += helmet.script.toString() + '\n';
+      if (helmet.title) headTags += helmet.title.toString() + '\n';
+      if (helmet.meta) headTags += helmet.meta.toString() + '\n';
+      if (helmet.link) headTags += helmet.link.toString() + '\n';
+      if (helmet.script) headTags += helmet.script.toString() + '\n';
     }
 
     let renderedHtml = html;
-    if (route === '/privacy-policy/' || route === '/terms-conditions/' || route === '/blog/luxury-event-av-lighting-packages-polished-launches/' || route === '/blog/luxury-event-timeline-templates-abu-dhabi/' || route === '/blog/uae-national-day-event-planning-abu-dhabi-dubai/') {
-      // In React 19 SSR, document metadata (<title>, <meta>, <link>) is rendered into body/root HTML.
-      // Move metadata elements into <head> so SEO meta description is in the initial server-rendered HTML head.
-      const extracted = [];
-      const titleMatch = renderedHtml.match(/<title[^>]*>[\s\S]*?<\/title>/i);
-      if (titleMatch) {
-        extracted.push(titleMatch[0]);
-        renderedHtml = renderedHtml.replace(titleMatch[0], '');
+    
+    // In React 19 SSR, document metadata (<title>, <meta>, <link>) is often rendered into body/root HTML.
+    // Move metadata elements into <head> for ALL routes so SEO tags are in the initial server-rendered HTML <head>.
+    const extracted = [];
+    const titleMatch = renderedHtml.match(/<title[^>]*>[\s\S]*?<\/title>/i);
+    if (titleMatch) {
+      extracted.push(titleMatch[0]);
+      renderedHtml = renderedHtml.replace(titleMatch[0], '');
+    }
+    const metaMatches = renderedHtml.match(/<meta[^>]*>/gi) || [];
+    for (const m of metaMatches) {
+      extracted.push(m);
+      renderedHtml = renderedHtml.replace(m, '');
+    }
+    const canonicalMatch = renderedHtml.match(/<link[^>]*rel=["']canonical["'][^>]*>/i);
+    if (canonicalMatch) {
+      extracted.push(canonicalMatch[0]);
+      renderedHtml = renderedHtml.replace(canonicalMatch[0], '');
+    }
+
+    if (extracted.length > 0) {
+      headTags = extracted.join('\n') + '\n' + headTags;
+    }
+
+    // Canonical verification: ensure route has matching canonical URL
+    const canonicalCheck = headTags.match(/<link[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["'][^>]*>/i);
+    if (canonicalCheck) {
+      const canonicalHref = canonicalCheck[1];
+      const expectedHref = `https://perfectpartyeventsae.com${route}`;
+      if (canonicalHref !== expectedHref) {
+        console.warn(`[CANONICAL CHECK WARNING] Route ${route} has canonical ${canonicalHref}, expected ${expectedHref}`);
+      } else {
+        console.log(`[CANONICAL VERIFIED] Route ${route} -> ${canonicalHref}`);
       }
-      const metaMatches = renderedHtml.match(/<meta[^>]*>/gi) || [];
-      for (const m of metaMatches) {
-        extracted.push(m);
-        renderedHtml = renderedHtml.replace(m, '');
-      }
-      const canonicalMatch = renderedHtml.match(/<link[^>]*rel=["']canonical["'][^>]*>/i);
-      if (canonicalMatch) {
-        extracted.push(canonicalMatch[0]);
-        renderedHtml = renderedHtml.replace(canonicalMatch[0], '');
-      }
-      if (extracted.length > 0) {
-        headTags = extracted.join('\n') + '\n';
-      }
+    } else {
+      console.warn(`[CANONICAL MISSING] Route ${route} has no canonical tag in headTags!`);
     }
 
     // Insert head tags before </head> and body HTML inside <div id="root"></div>
@@ -135,7 +177,10 @@ async function prerender() {
   console.log('Cleaning up server directory...');
   await fs.rm(path.join(DIST_DIR, 'server'), { recursive: true, force: true });
   
-  console.log('Prerendering completed successfully.');
+  // Synchronize sitemap.xml in public/ and dist/
+  await syncSitemapFiles();
+
+  console.log('Prerendering and sitemap generation completed successfully.');
 }
 
 prerender().catch(err => {

@@ -7,7 +7,7 @@ import './ExhibitionStands.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const canonicalUrl = 'https://perfectpartyeventsae.com/services/exhibition-stand-design-abu-dhabi';
+const canonicalUrl = 'https://perfectpartyeventsae.com/services/exhibition-stand-design-abu-dhabi/';
 const standImage = '/services/1.png';
 const detailImage = '/services/3.png';
 
@@ -295,7 +295,7 @@ const ExhibitionStands = () => {
           <nav className="es-breadcrumbs" aria-label="Breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/services">Services</Link>
+            <Link to="/services/">Services</Link>
             <span>/</span>
             <Link to="/corporate-events/">Corporate Events</Link>
             <span>/</span>
@@ -310,8 +310,8 @@ const ExhibitionStands = () => {
             Create extraordinary exhibition experiences through bespoke stand design, premium fabrication, immersive visitor engagement, and flawless on-site execution across Abu Dhabi and the UAE.
           </p>
           <div className="es-hero-actions" aria-label="Exhibition stand actions">
-            <Link to="/contact-us" className="es-btn es-btn-primary">Request a Consultation</Link>
-            <Link to="/gallery" className="es-btn es-btn-secondary">View Our Portfolio</Link>
+            <Link to="/contact-us/" className="es-btn es-btn-primary">Request a Consultation</Link>
+            <Link to="/gallery/" className="es-btn es-btn-secondary">View Our Portfolio</Link>
           </div>
         </div>
       </section>
@@ -448,8 +448,8 @@ const ExhibitionStands = () => {
             Whether you are exhibiting at a major trade show, government expo, technology exhibition, or international business summit, our team creates bespoke exhibition environments that elevate your brand and maximize visitor engagement.
           </p>
           <div className="es-hero-actions">
-            <Link to="/contact-us" className="es-btn es-btn-primary">Request Consultation</Link>
-            <Link to="/contact-us" className="es-btn es-btn-secondary">Speak With Our Team</Link>
+            <Link to="/contact-us/" className="es-btn es-btn-primary">Request Consultation</Link>
+            <Link to="/contact-us/" className="es-btn es-btn-secondary">Speak With Our Team</Link>
           </div>
         </div>
       </section>

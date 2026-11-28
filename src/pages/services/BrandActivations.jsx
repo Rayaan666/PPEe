@@ -7,7 +7,7 @@ import './BrandActivations.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const canonicalUrl = 'https://perfectpartyeventsae.com/services/brand-activation-agency-abu-dhabi';
+const canonicalUrl = 'https://perfectpartyeventsae.com/services/brand-activation-agency-abu-dhabi/';
 const activationImage = '/services/5.png';
 const detailImage = '/services/1.png';
 
@@ -293,7 +293,7 @@ const BrandActivations = () => {
           <nav className="act-breadcrumbs" aria-label="Breadcrumb">
             <Link to="/">Home</Link>
             <span>/</span>
-            <Link to="/services">Services</Link>
+            <Link to="/services/">Services</Link>
             <span>/</span>
             <Link to="/corporate-events/">Corporate Events</Link>
             <span>/</span>
@@ -308,7 +308,7 @@ const BrandActivations = () => {
             Premium experiential marketing for brands that want pop-ups, mall activations, digital installations, product engagement zones, and interactive consumer moments across the UAE.
           </p>
           <div className="act-hero-actions">
-            <Link to="/contact-us" className="act-btn act-btn-primary">Plan Your Activation</Link>
+            <Link to="/contact-us/" className="act-btn act-btn-primary">Plan Your Activation</Link>
           </div>
         </div>
       </section>
@@ -448,8 +448,8 @@ const BrandActivations = () => {
             </div>
           </div>
           <div className="act-cta-actions">
-            <Link to="/contact-us" className="act-btn act-btn-primary">Request a Custom Proposal</Link>
-            <Link to="/contact-us" className="act-btn act-btn-secondary" style={{ border: '1px solid var(--color-warm-white)', color: 'var(--color-warm-white)', background: 'rgba(255, 255, 255, 0.12)' }}>Speak to an Experiential Producer</Link>
+            <Link to="/contact-us/" className="act-btn act-btn-primary">Request a Custom Proposal</Link>
+            <Link to="/contact-us/" className="act-btn act-btn-secondary" style={{ border: '1px solid var(--color-warm-white)', color: 'var(--color-warm-white)', background: 'rgba(255, 255, 255, 0.12)' }}>Speak to an Experiential Producer</Link>
           </div>
         </div>
       </section>

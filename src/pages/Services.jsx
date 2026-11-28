@@ -80,7 +80,7 @@ const Services = () => {
           name="description"
           content="Explore our bespoke event services in Abu Dhabi and Dubai, including exhibition stands, corporate galas, product launches, brand activations, and conferences."
         />
-        <link rel="canonical" href="https://perfectpartyeventsae.com/services" />
+        <link rel="canonical" href="https://perfectpartyeventsae.com/services/" />
       </Helmet>
       
       {/* Background Ambience */}
