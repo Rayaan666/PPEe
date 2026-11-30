@@ -420,6 +420,18 @@ const Home = () => {
                     key={num} 
                   />
                 ))}
+                <img 
+                  src="https://res.cloudinary.com/iiddvwaz/image/upload/v1/WhatsApp_Image_2026-11-25_at_8.23.11_AM-removebg-preview" 
+                  alt="Sanad Abu Dhabi" 
+                  className="partner-logo" 
+                  loading="lazy"
+                />
+                <img 
+                  src="https://res.cloudinary.com/iiddvwaz/image/upload/v1/WhatsApp_Image_2026-11-25_at_8.24.51_AM-removebg-preview" 
+                  alt="SLB" 
+                  className="partner-logo" 
+                  loading="lazy"
+                />
               </div>
             </div>
           </div>
