@@ -34,7 +34,8 @@ export const sitemapEntries = [
   { loc: 'https://perfectpartyeventsae.com/blog/outdoor-event-rentals-abu-dhabi-open-air-venues/', lastmod: '2026-10-04' },
   { loc: 'https://perfectpartyeventsae.com/blog/luxury-event-av-lighting-packages-polished-launches/', lastmod: '2026-11-08' },
   { loc: 'https://perfectpartyeventsae.com/blog/luxury-event-timeline-templates-abu-dhabi/', lastmod: '2026-11-08' },
-  { loc: 'https://perfectpartyeventsae.com/blog/uae-national-day-event-planning-abu-dhabi-dubai/', lastmod: '2026-11-08' }
+  { loc: 'https://perfectpartyeventsae.com/blog/uae-national-day-event-planning-abu-dhabi-dubai/', lastmod: '2026-11-08' },
+  { loc: 'https://perfectpartyeventsae.com/blog/luxury-wedding-planning-abu-dhabi/', lastmod: '2026-11-30' }
 ];
 
 // Routes to pre-render (25 canonical sitemap routes + 2 legal utility pages)

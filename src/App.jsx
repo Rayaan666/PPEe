@@ -25,6 +25,7 @@ import BlogPostOutdoorRentals from './pages/BlogPostOutdoorRentals';
 import BlogPostLuxuryAV from './pages/BlogPostLuxuryAV';
 import BlogPostEventTimelines from './pages/BlogPostEventTimelines';
 import BlogPostNationalDay from './pages/BlogPostNationalDay';
+import BlogPostLuxuryWeddingAbuDhabi from './pages/BlogPostLuxuryWeddingAbuDhabi';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsConditions from './pages/TermsConditions';
 
@@ -118,6 +119,8 @@ export function AppContent() {
           <Route path="/blog/luxury-event-timeline-templates-abu-dhabi/" element={<BlogPostEventTimelines />} />
           <Route path="/blog/uae-national-day-event-planning-abu-dhabi-dubai" element={<BlogPostNationalDay />} />
           <Route path="/blog/uae-national-day-event-planning-abu-dhabi-dubai/" element={<BlogPostNationalDay />} />
+          <Route path="/blog/luxury-wedding-planning-abu-dhabi" element={<BlogPostLuxuryWeddingAbuDhabi />} />
+          <Route path="/blog/luxury-wedding-planning-abu-dhabi/" element={<BlogPostLuxuryWeddingAbuDhabi />} />
 
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/gallery/" element={<Gallery />} />

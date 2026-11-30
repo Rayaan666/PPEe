@@ -1,5 +1,20 @@
 export const blogPosts = [
   {
+    id: 'luxury-wedding-planning-abu-dhabi',
+    slug: 'luxury-wedding-planning-abu-dhabi',
+    path: '/blog/luxury-wedding-planning-abu-dhabi/',
+    title: 'Luxury Wedding Planning in Abu Dhabi',
+    date: '30th November 2026',
+    dateIso: '2026-11-30',
+    author: 'Business',
+    editor: 'Fareeha',
+    featuredImage: '/blog/luxury-wedding-planning-abu-dhabi.webp',
+    imageAlt: 'Elegantly styled luxury wedding reception in Abu Dhabi with refined floral arrangements and ambient candlelight',
+    excerpt: 'A wedding brings families, guests, venues and many moving parts together. The details should feel considered from the first impression to the final setting.',
+    category: 'Private Celebrations',
+    readTime: '4 min read'
+  },
+  {
     id: 'uae-national-day-event-planning-abu-dhabi-dubai',
     slug: 'uae-national-day-event-planning-abu-dhabi-dubai',
     path: '/blog/uae-national-day-event-planning-abu-dhabi-dubai/',
